@@ -11,15 +11,15 @@
 </head>
 <body>
   <main>
-    <h1>Did you mean <a href="https://localhost:8787/">https://localhost:8787</a>?</h1>
+    <h1>Did you mean <a href="http://localhost:8787/">http://localhost:8787</a>?</h1>
     <p>You are on <strong>localhost8787.com</strong>, a real website on the internet - not your machine.
       Your browser (or its search bar) probably turned <code>localhost:8787</code> into a web search or
       a <code>.com</code> guess because nothing answered on that port.</p>
     <h2>Things to check</h2>
     <ul>
       <li>Is your dev server actually running? Start it, then try
-        <a href="http://localhost:8787/"><code>http://localhost:8787/</code></a> or
-        <a href="https://localhost:8787/"><code>https://localhost:8787/</code></a> again.</li>
+        <a href="http://localhost:8787/"><code>http://localhost:8787/</code></a> again, or
+        <a href="https://localhost:8787/"><code>https://localhost:8787/</code></a> if you have set it up to serve HTTPS.</li>
       <li>Is it listening on port <code>8787</code>? Check the port in its startup output
         (8787 is the default for Cloudflare's <code>wrangler dev</code>, among others).</li>
       <li>Type the scheme explicitly - <code>http://localhost:8787</code> - so the address bar
